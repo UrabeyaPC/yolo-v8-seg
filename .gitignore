@@ -1,0 +1,26 @@
+# Ignore everything
+/*
+/.venv/
+
+# But keep this .gitignore so Git can read the exceptions
+!.gitignore
+
+# Keep the runs directory and all its contents
+!/runs/
+!/runs/**
+
+# Optional: keep hidden runs (if named .runs)
+!/.runs/
+!/.runs/**
+
+# Python virtual environments
+venv/
+venv/**
+env/
+env/**
+ENV/
+ENV/**
+.env/
+.env/**
+.Python/
+pip-selfcheck.json
